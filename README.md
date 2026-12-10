@@ -46,3 +46,26 @@ sont disponibles localement. Le dataset combiné exact
 utilisé pour V4.1 reste à récupérer depuis Colab ou Drive.
 
 Les licences originales restent applicables.
+
+## Livrables du projet
+
+| Livrable | Accès |
+|---|---|
+| Code source du projet | [HelmetGuard AI](https://github.com/yahyawx05/helmetguard-ai) |
+| Rapport technique final | [Télécharger le rapport PDF](./01_HelmetGuard_AI_Rapport_Technique_Final.pdf) |
+| Présentation finale | [Télécharger la présentation PDF](./02_HelmetGuard_AI_Presentation_Finale.pdf) |
+| Datasets | [Télécharger les datasets](../../releases) |
+
+## Membres de l'équipe
+
+- Yahya Rtiby — Intelligence artificielle et intégration
+- Hiba Azendour — Datasets et évaluation scientifique
+- Soufiane Laghzaoui — Backend
+- Ilyas Zaouia — Frontend
+- Ali Saba — Infrastructure et DevOps
+
+**Établissement :** ENSA Marrakech
+
+**Filière :** RSSP — 5ème année
+
+**Année universitaire :** 2026/2027
